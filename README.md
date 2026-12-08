@@ -1,1 +1,1 @@
-# simple
+git clone https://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@github.com/KMCTECHSOLUTIONS-HUB/hospital-management-system-by-rushisrii.git
